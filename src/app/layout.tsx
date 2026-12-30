@@ -37,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         ) + ' dark'
       }
     >
-      <body className="flex min-h-full flex-col">
+      <body className="flex min-h-svh flex-col">
         <Header />
         {children}
         <Footer />
