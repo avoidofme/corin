@@ -4,6 +4,10 @@ const Container = ({
 }: {
   children: React.ReactNode;
   className?: string;
-}) => <main className={className + ' flex-1 p-4'}>{children}</main>;
+}) => (
+  <main className={className + ' mx-auto flex w-355 max-w-svw flex-1 flex-col p-4'}>
+    {children}
+  </main>
+);
 
 export default Container;
