@@ -10,7 +10,9 @@ const NotFound = () => (
       <p className="text-start">Looks like you are lost.</p>
       <hr className="my-2" />
       <Link href="/">
-        <Button className="mx-5 w-[calc(100%-2.5rem)]">Back to home</Button>
+        <Button className="mx-5 w-[calc(100%-2.5rem)]" size="lg">
+          Back to home
+        </Button>
       </Link>
     </header>
   </Container>
