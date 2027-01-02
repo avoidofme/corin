@@ -23,7 +23,13 @@ const PostPage = async ({ params }: { params: Promise<{ id: string }> }) => {
 
   if (!id) notFound();
 
-  const [post] = await db.select().from(posts).where(eq(posts.id, id));
+  let post: typeof posts.$inferSelect;
+  try {
+    [post] = await db.select().from(posts).where(eq(posts.id, id));
+  } catch (err) {
+    console.error(err);
+    notFound();
+  }
 
   if (!post) notFound();
 
